@@ -1,0 +1,5 @@
+---
+pve1:
+  url: https://192.168.3.200:8006
+  username: homepage@pam!monitoring
+  token: f90102bf-0570-463f-9d82-dc50c4cfc60d

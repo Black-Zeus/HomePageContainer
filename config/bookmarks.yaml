@@ -1,0 +1,16 @@
+---
+- Herramientas:
+    - GitHub:
+        - icon: github.png
+          href: https://github.com
+    - ChatGPT:
+        - icon: openai.png
+          href: https://chat.openai.com
+
+- Documentación:
+    - Proxmox Docs:
+        - icon: proxmox.png
+          href: https://pve.proxmox.com/wiki/
+    - Docker Docs:
+        - icon: docker.png
+          href: https://docs.docker.com

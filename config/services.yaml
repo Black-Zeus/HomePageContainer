@@ -1,0 +1,108 @@
+---
+# Infraestructura
+- Infraestructura:
+    - Proxmox:
+        icon: /images/icons/proxmox.png
+        href: https://proxmox.vass-home.duckdns.org
+        description: Hipervisor - Proxmox VE 9.0.11
+        #widget:
+        #  type: proxmox
+        #  node: pve1
+        
+    - Portainer:
+        icon: /images/icons/portainer.png
+        href: https://portainer.vass-home.duckdns.org
+        description: Docker Management
+
+# Servicios de Red
+- Red:
+    - AdGuard Home:
+        icon: /images/icons/adguard.png
+        href: https://adguard.vass-home.duckdns.org
+        description: DNS & Ad Blocking
+        
+    - Nginx Proxy Manager:
+        icon: /images/icons/nginx.png
+        href: https://nginx.vass-home.duckdns.org
+        description: Reverse Proxy
+        
+    - Router Local:
+        icon: /images/icons/huawei.png
+        href: https://router.vass-home.duckdns.org
+        description: Huawei AX3
+        
+    - Router ISP:
+        icon: /images/icons/huawei.png
+        href: https://isp.vass-home.duckdns.org
+        description: HG8245Q2
+
+# Smart Home
+- Smart Home:
+    - Home Assistant:
+        icon: /images/icons/homeassistant.png
+        href: https://haos.vass-home.duckdns.org
+        description: Domótica
+
+# Desarrollo
+- Desarrollo:
+    - VS Code:
+        icon: /images/icons/vscode.png
+        href: https://code.vass-home.duckdns.org
+        description: Editor de código
+        
+    - Dashboard:
+        icon: /images/icons/dashboard.png
+        href: https://inicio.vass-home.duckdns.org
+        description: Esta página
+
+# Inteligencia Artificial
+- Inteligencia Artificial:
+    - ChatGPT:
+        icon: /images/icons/chatgpt.png
+        href: https://chat.openai.com
+        description: OpenAI ChatGPT
+        target: _blank
+        
+    - Claude:
+        icon: /images/icons/claude.png
+        href: https://claude.ai
+        description: Anthropic Claude
+        target: _blank
+        
+    - Gemini:
+        icon: /images/icons/gemini.png
+        href: https://gemini.google.com
+        description: Google Gemini
+        target: _blank
+        
+    - Copilot:
+        icon: /images/icons/copilot.png
+        href: https://copilot.microsoft.com
+        description: Microsoft Copilot
+        target: _blank
+
+# Streaming
+- Streaming:
+    - YouTube:
+        icon: /images/icons/youtube.png
+        href: https://youtube.com
+        description: Videos y música
+        target: _blank
+        
+    - Netflix:
+        icon: /images/icons/netflix.png
+        href: https://netflix.com
+        description: Películas y series
+        target: _blank
+        
+    - Prime Video:
+        icon: /images/icons/primevideo.png
+        href: https://primevideo.com
+        description: Amazon Prime
+        target: _blank
+        
+    - Crunchyroll:
+        icon: /images/icons/crunchyroll.png
+        href: https://crunchyroll.com
+        description: Anime
+        target: _blank

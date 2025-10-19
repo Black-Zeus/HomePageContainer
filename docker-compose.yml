@@ -1,0 +1,17 @@
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage
+    restart: unless-stopped
+    ports:
+      - 3000:3000
+    volumes:
+      - ./config:/app/config
+      - ./config/media:/app/public/images  # ← Cambiar de icons a images
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      PUID: 0  # ← Cambiar a 0 (root)
+      PGID: 0  # ← Cambiar a 0 (root)
+      TZ: America/Santiago
+      HOMEPAGE_ALLOWED_HOSTS: inicio.vass-home.duckdns.org,192.168.3.251,localhost
+      NODE_TLS_REJECT_UNAUTHORIZED: "0"

@@ -1,0 +1,4 @@
+---
+# Integración con Docker local
+my-docker:
+  socket: /var/run/docker.sock

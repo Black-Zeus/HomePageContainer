@@ -1,0 +1,39 @@
+---
+title: Dashboard - Vass Home
+favicon: /images/favicon/favicon.png 
+
+theme: dark
+color: slate
+
+headerStyle: boxed
+
+background:
+  image: /images/background/background.jpg 
+  blur: md
+  saturate: 110
+  brightness: 45
+  opacity: 25
+
+layout:
+  Infraestructura:
+    style: row
+    columns: 2
+  Red:
+    style: row
+    columns: 4
+  Smart Home:
+    style: row
+    columns: 2
+  Desarrollo:
+    style: row
+    columns: 2
+  Inteligencia Artificial:
+    style: row
+    columns: 4
+  Streaming:
+    style: row
+    columns: 4
+
+hideVersion: false
+showStats: true
+target: _blank
