@@ -13,9 +13,14 @@
             node: pve1
         
     - Portainer:
-        icon: /images/icons/portainer.png
-        href: https://portainer.vass-home.duckdns.org
-        description: Docker Management
+            icon: /images/icons/portainer.png
+            href: https://portainer.vass-home.duckdns.org
+            description: Docker Management
+            widget:
+                type: portainer
+                url: https://192.168.3.251:9443
+                env: 3
+                key: ptr_xP9F3krvl9ELv2KTI9cQTJF+MSGtwCC3/5feEbCQUNY=
 
 # Servicios de Red
 - Red:
