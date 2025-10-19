@@ -5,9 +5,12 @@
         icon: /images/icons/proxmox.png
         href: https://proxmox.vass-home.duckdns.org
         description: Hipervisor - Proxmox VE 9.0.11
-        #widget:
-        #  type: proxmox
-        #  node: pve1
+        widget:
+            type: proxmox
+            url: https://192.168.3.200:8006
+            username: homepage@pam!monitoring
+            password: f90102bf-0570-463f-9d82-dc50c4cfc60d
+            node: pve1
         
     - Portainer:
         icon: /images/icons/portainer.png
